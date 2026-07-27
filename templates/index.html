@@ -1,0 +1,208 @@
+<!--
+═══════════════════════════════════════════════════════════════
+    ° Ink & Silence
+Archivo : index.html
+Autor   : Nelav
+Versión : 1.0
+Sesión  : #001
+
+Descripción:
+Plantilla principal de la aplicación.
+
+═══════════════════════════════════════════════════════════════
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink & Silence</title>
+
+    <!-- - Css - -->
+    <link rel="stylesheet"
+        href="{{url_for('static', filename='css/style.css')}}">
+
+
+</head>
+
+<body>
+
+    <main class="application">
+
+        <!-- Decoración superior -->
+            <img
+                class="scene-corner top-left"
+                src="{{ url_for('static', filename='img/decoracion_sup_izquierda.png') }}"
+                alt="">
+
+            <img        
+                class="scene-corner top-right"
+            src="{{ url_for('static', filename='img/decoracion_sup_derecha.png') }}"
+            alt="">
+
+        <!-- Decoración inferior -->
+            <img
+                class="scene-corner bottom-left"
+                src="{{ url_for('static', filename='img/decoracion_inf_izquierda.png') }}"
+                alt="">
+
+            <img
+            class="scene-corner bottom-right"
+            src="{{ url_for('static', filename='img/decoracion_inf_derecha.png') }}"
+            alt="">
+
+        <!-- ! Escena 1. -->
+
+        <section 
+            class="scene active"
+            data-scene="1">
+
+
+            <h1 class="scene-title">
+                There's something for you...
+            </h1>
+
+            <img 
+                class="scene-chibi scene-clickable"
+                src="{{ url_for('static', filename='img/scene_01_mail.png') }}"
+                alt="Chibi entregando una carta">
+
+
+        </section>
+
+        <!-- ! Escena 2. -->
+        <section 
+            class="scene"
+            data-scene="2">
+
+
+            <h1 class="scene-title">
+                It has been waiting...
+            </h1>
+
+            <img 
+                class="scene-envelope scene-clickable"
+                src="{{ url_for('static', filename='img/scene_02_envelope.png') }}"
+                alt="Sobre cerrado">
+
+        
+        </section>
+
+        <!-- ! Escena 3. -->
+        <section 
+            class="scene"
+            data-scene="3">
+
+
+            <h1 class="scene-title">
+                Every secret begins sealed...
+
+            </h1>
+
+            <img 
+                class="scene-envelope scene-clickable"
+                src="{{ url_for('static', filename='img/scene_03_envelope_open.png') }}"
+                alt="Sobre abierto">
+
+        
+        </section>
+
+        <!-- ! Escena 4. -->
+        <section 
+            class="scene"
+            data-scene="4">
+
+
+            <h1 class="scene-title">
+                Whenever you're ready...
+            </h1>
+
+            <img
+                class="scene-envelope scene-clickable"
+                src="{{ url_for('static', filename='img/scene_04_letter_preview.png') }}"
+                alt="Carta parcialmente visible">
+
+
+        </section>
+
+        <!-- ! Escena 5. -->
+        <section class="scene" data-scene="5">
+            
+            <!-- contenedor principal -->
+            <div class="letter-container">
+
+                <!-- articulo de la carta -->
+                <article class="letter">
+
+                    <!-- decoracion superior -->
+                    <div class="letter-top-decoration">
+
+                        <img 
+                            src="{{ url_for('static', filename='img/decoracion_carta.png') }}"
+                            alt="Decoración florar superior">
+                    </div>
+
+                    <!-- encabezado -->
+                    <header class="letter-header">
+
+                        <h2>
+                            My Dear...
+                        </h2>
+
+                    </header>
+
+                    <!-- cuerpo de la carta -->
+                    <section class="letter-body">
+
+                        <p>
+                            This is where every feeling will be written...
+                        </p>
+
+                    </section>
+
+                    <!-- Firma -->
+                    <footer class="letter-footer">
+
+                        <p>
+                            Yours sincerely,
+                        </p>
+
+                        <p>
+                            Nelav
+                        </p>
+
+                    </footer>
+
+                    <!-- decoracion inferior -->
+                    <div class="letter-bottom-decoration">
+
+                        <img 
+                            src="{{ url_for('static', filename='img/decoracion_carta.png') }}"
+                            alt="Decoración florar inferior">
+                    </div>
+
+                </article>
+
+                <!-- - Boton - -->
+                <button
+                    class="button"
+                    id="restartButton">
+
+                    Carry these words again...
+
+                </button>
+
+            </div>
+        
+        </section>
+
+        
+
+    </main>
+
+    <!-- ! JavaScrip -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    
+</body>
+</html>
